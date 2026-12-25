@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz Pioneers](previewimage.png)
 
+## History
+
+In 1886 Carl Benz patented a three-wheeled vehicle designed around its petrol engine. That same year Gottlieb Daimler and Wilhelm Maybach fitted a high-speed engine to a four-wheeled carriage. The two projects began independently, in Mannheim and Cannstatt, and offered quite different answers to the question of what a motor car should look like.
+
+In August 1888 Bertha Benz took her sons Eugen and Richard from Mannheim to Pforzheim in a Patent-Motorwagen. The journey demonstrated that the car could carry a family well beyond the workshop. Carl Benz’s double-pivot steering system opened the way to the four-wheeled Victoria in 1893, followed by the lighter Velo in 1894.
+
+By the turn of the century Maybach’s **Mercedes 35 PS** had a long wheelbase, low centre of gravity and distinctive honeycomb radiator. Named after Emil Jellinek’s daughter Mercédès, it made its reputation at Nice in March 1901. Only fifteen years separated it from the motorised carriage.
+
 ## Installation
 
 1. [Download 900000021.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-Pioneers/raw/refs/heads/main/production/900000021.zip).
