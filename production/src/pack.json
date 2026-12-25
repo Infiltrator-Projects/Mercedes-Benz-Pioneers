@@ -1,0 +1,762 @@
+{
+  "id": "900000021",
+  "repo": "Mercedes-Benz-Pioneers",
+  "pack": "Pioneers",
+  "series": 21,
+  "brand": "MB",
+  "mark": "BENZ",
+  "title": "Mercedes-Benz Pioneers",
+  "note": "Mercedes-Benz Pioneers covers 20 configurations with in-game availability spanning 1900–1903. The starting dates include the low-power fuel workaround. The Velo retains 1.1 kW and its 1901 start.",
+  "description": "Mercedes-Benz Pioneers covers 20 configurations with in-game availability spanning 1900–1903. The starting dates include the low-power fuel workaround. The Velo retains 1.1 kW and its 1901 start.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 10,
+  "cylinders": 1,
+  "vehicles": {
+    "benz_patent_1": {
+      "name": "1886 Benz Patent-Motorwagen Nr. 1",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$NAME_STR \"1886 Benz Patent-Motorwagen Nr. 1\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 16",
+        "$MOVEMENT_POWER_KW 1",
+        "$MOVEMENT_EMPTY_WEIGHT 0.265",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 16,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        16.0
+      ],
+      "source": {
+        "main": "7de6796311c72659a48db645",
+        "lod1": "2ec94b4b713c5f92f3a82906"
+      }
+    },
+    "benz_patent_2": {
+      "name": "1886 Benz Patent-Motorwagen Nr. 2",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$NAME_STR \"1886 Benz Patent-Motorwagen Nr. 2\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 15",
+        "$MOVEMENT_POWER_KW 1",
+        "$MOVEMENT_EMPTY_WEIGHT 0.34",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 15,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        6.75,
+        15.0
+      ],
+      "source": {
+        "main": "5fcb9bf6f93f93f997ad413e",
+        "lod1": "9ce6a66b030b3b2126649c26"
+      }
+    },
+    "benz_patent_3": {
+      "name": "1888 Benz Patent-Motorwagen Nr. 3",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$NAME_STR \"1888 Benz Patent-Motorwagen Nr. 3\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 16",
+        "$MOVEMENT_POWER_KW 1.84",
+        "$MOVEMENT_EMPTY_WEIGHT 0.479",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 16,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        7.2,
+        16.0
+      ],
+      "source": {
+        "main": "7d37c6b63c242bfad880be30",
+        "lod1": "d0081a497efa5d758d70af1e"
+      }
+    },
+    "mercedes_35ps_rennwagen": {
+      "name": "1900 Mercedes 35 PS - 2-seat Rennwagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$NAME_STR \"1900 Mercedes 35 PS - 2-seat Rennwagen\"",
+        "$FAMILY 900000021/mercedes_35ps",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 86",
+        "$MOVEMENT_POWER_KW 25.7",
+        "$MOVEMENT_EMPTY_WEIGHT 1.112",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1900 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 86,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        17.2,
+        36.12,
+        60.2,
+        86.0
+      ],
+      "source": {
+        "main": "98c88c251b45c289e506ffa7",
+        "lod1": "cacd1e0cdb9107b7fdfccd7b"
+      }
+    },
+    "mercedes_35ps": {
+      "name": "1901 Mercedes 35 PS - 4-seat Phaeton",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.51730 1.06400 1.62850",
+        "$LIGHT_FORWARD -0.51730 1.06400 1.62850",
+        "$NAME_STR \"1901 Mercedes 35 PS - 4-seat Phaeton\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 75",
+        "$MOVEMENT_POWER_KW 25.7",
+        "$MOVEMENT_EMPTY_WEIGHT 1.200",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1902",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 75,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        15.0,
+        31.5,
+        52.5,
+        75.0
+      ],
+      "source": {
+        "main": "6d0ddad01e6d35570cf6bf68",
+        "lod1": "8ff4398d73cfec8ceb64c582"
+      }
+    },
+    "mercedes_35ps_six_seat": {
+      "name": "1901 Mercedes 35 PS - 6-seater",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.51730 1.06400 1.84550",
+        "$LIGHT_FORWARD -0.51730 1.06400 1.84550",
+        "$NAME_STR \"1901 Mercedes 35 PS - 6-seater\"",
+        "$FAMILY 900000021/mercedes_35ps",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 70",
+        "$MOVEMENT_POWER_KW 25.7",
+        "$MOVEMENT_EMPTY_WEIGHT 1.280",
+        "$RESOURCE_CAPACITY 6",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 70,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        14.0,
+        29.4,
+        49.0,
+        70.0
+      ],
+      "source": {
+        "main": "d1dc8b81905f252af3a6c7cd",
+        "lod1": "157fabf73c4c7d15b270f730"
+      }
+    },
+    "mercedes_8_11ps": {
+      "name": "1901 Mercedes 8/11 PS Phaeton",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.51730 1.06400 1.55150",
+        "$LIGHT_FORWARD -0.51730 1.06400 1.55150",
+        "$NAME_STR \"1901 Mercedes 8/11 PS Phaeton\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 40",
+        "$MOVEMENT_POWER_KW 5.88",
+        "$MOVEMENT_EMPTY_WEIGHT 0.85",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1903",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 40,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        8.0,
+        16.8,
+        28.0,
+        40.0
+      ],
+      "source": {
+        "main": "6dd0cc80fc268b28c5632439",
+        "lod1": "343297fe0fa6541f687644ee"
+      }
+    },
+    "mercedes_12_16ps": {
+      "name": "1901 Mercedes 12/16 PS Phaeton",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.51730 1.06400 1.63500",
+        "$LIGHT_FORWARD -0.51730 1.06400 1.63500",
+        "$NAME_STR \"1901 Mercedes 12/16 PS Phaeton\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 50",
+        "$MOVEMENT_POWER_KW 8.83",
+        "$MOVEMENT_EMPTY_WEIGHT 0.95",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1903",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 5,
+      "speed": 50,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gears": [
+        10.0,
+        21.0,
+        35.0,
+        50.0
+      ],
+      "source": {
+        "main": "566584a7d78b2f214b8e9387",
+        "lod1": "8cb5ef8679bf89742739a90e"
+      }
+    },
+    "daimler_motorkutsche": {
+      "name": "1886 Daimler Motorkutsche",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48774 1.17700 1.17800",
+        "$LIGHT_FORWARD -0.48774 1.17700 1.17800",
+        "$NAME_STR \"1886 Daimler Motorkutsche\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 18",
+        "$MOVEMENT_POWER_KW 1",
+        "$MOVEMENT_EMPTY_WEIGHT 0.29",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 2,
+      "speed": 18,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        8.1,
+        18.0
+      ],
+      "source": {
+        "main": "8ac53f2dbf266d0e797c9639",
+        "lod1": "a04b0ab1168ae5b67d22cc7f"
+      }
+    },
+    "benz_victoria": {
+      "name": "1893 Benz Victoria",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48552 1.17700 0.90600",
+        "$LIGHT_FORWARD -0.48552 1.17700 0.90600",
+        "$NAME_STR \"1893 Benz Victoria\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 18",
+        "$MOVEMENT_POWER_KW 2.21",
+        "$MOVEMENT_EMPTY_WEIGHT 0.65",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 18,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        8.1,
+        18.0
+      ],
+      "source": {
+        "main": "fad228b0c40d828bf945ba03",
+        "lod1": "064c1f45b5a24dabd2aeb2b3"
+      }
+    },
+    "benz_velo": {
+      "name": "1894 Benz Velo",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.47776 1.17700 0.89150",
+        "$LIGHT_FORWARD -0.47776 1.17700 0.89150",
+        "$NAME_STR \"1894 Benz Velo\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 20",
+        "$MOVEMENT_POWER_KW 1.1",
+        "$MOVEMENT_EMPTY_WEIGHT 0.28",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1902",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 2,
+      "speed": 20,
+      "siren": false,
+      "paint": [
+        0,
+        1
+      ],
+      "gears": [
+        9.0,
+        20.0
+      ],
+      "source": {
+        "main": "1a12bca6703cfc6d1c7d06a5",
+        "lod1": "5b80f4cd2afc85a75a812332"
+      }
+    },
+    "daimler_stahlrad": {
+      "name": "1889 Daimler Stahlradwagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.42419 1.17700 0.86700",
+        "$LIGHT_FORWARD -0.42419 1.17700 0.86700",
+        "$NAME_STR \"1889 Daimler Stahlradwagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 18",
+        "$MOVEMENT_POWER_KW 1.1",
+        "$MOVEMENT_EMPTY_WEIGHT 0.3",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 18,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        3.41,
+        7.83,
+        12.75,
+        18.0
+      ],
+      "source": {
+        "main": "967d090555901ea7c3a8a93d",
+        "lod1": "023cbc5c66e2dbefdaae5f6d"
+      }
+    },
+    "daimler_schroedter": {
+      "name": "1892 Daimler Schroedter-Wagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.47296 1.17700 0.90900",
+        "$LIGHT_FORWARD -0.47296 1.17700 0.90900",
+        "$NAME_STR \"1892 Daimler Schroedter-Wagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 18",
+        "$MOVEMENT_POWER_KW 1.47",
+        "$MOVEMENT_EMPTY_WEIGHT 0.55",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 18,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        4.82,
+        11.07,
+        18.0
+      ],
+      "source": {
+        "main": "914db4e38c7c2f7661319561",
+        "lod1": "0ce4a5a83add0f1e62f80fe3"
+      }
+    },
+    "benz_visavis": {
+      "name": "1893 Benz Vis-a-Vis",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.49846 1.17700 1.21350",
+        "$LIGHT_FORWARD -0.49846 1.17700 1.21350",
+        "$NAME_STR \"1893 Benz Vis-a-Vis\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 18",
+        "$MOVEMENT_POWER_KW 2.21",
+        "$MOVEMENT_EMPTY_WEIGHT 0.7",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 18,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        7.83,
+        18.0
+      ],
+      "source": {
+        "main": "c2d0f233f46faef619e684f7",
+        "lod1": "a078c45bee1dce1750cdd6ac"
+      }
+    },
+    "daimler_riemenwagen": {
+      "name": "1895 Daimler Riemenwagen 6 PS",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.47776 1.17700 1.23400",
+        "$LIGHT_FORWARD -0.47776 1.17700 1.23400",
+        "$NAME_STR \"1895 Daimler Riemenwagen 6 PS\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 24",
+        "$MOVEMENT_POWER_KW 4.41",
+        "$MOVEMENT_EMPTY_WEIGHT 0.8",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 24,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        4.55,
+        10.45,
+        16.99,
+        24.0
+      ],
+      "source": {
+        "main": "a5a3428143797e6418bc4f57",
+        "lod1": "213e15f59f927b78ad203075"
+      }
+    },
+    "daimler_phoenix": {
+      "name": "1897 Daimler Phoenix 4 PS",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.59859 1.06400 1.48400",
+        "$LIGHT_FORWARD -0.59859 1.06400 1.48400",
+        "$NAME_STR \"1897 Daimler Phoenix 4 PS\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 24",
+        "$MOVEMENT_POWER_KW 2.94",
+        "$MOVEMENT_EMPTY_WEIGHT 0.85",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1902",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 24,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        4.55,
+        10.45,
+        16.99,
+        24.0
+      ],
+      "source": {
+        "main": "bf5b9aefec83d7554a05f11f",
+        "lod1": "c2ee785dd0340c88eb5ab394"
+      }
+    },
+    "benz_ideal": {
+      "name": "1898 Benz Ideal",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48996 1.17700 0.93050",
+        "$LIGHT_FORWARD -0.48996 1.17700 0.93050",
+        "$NAME_STR \"1898 Benz Ideal\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 25",
+        "$MOVEMENT_POWER_KW 2.21",
+        "$MOVEMENT_EMPTY_WEIGHT 0.42",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1902",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 25,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        10.88,
+        25.0
+      ],
+      "source": {
+        "main": "06fbf35be2e82f7b0f5f1a79",
+        "lod1": "459cfe2cff6e9338248d363b"
+      }
+    },
+    "benz_dosados": {
+      "name": "1899 Benz Dos-a-Dos 5 PS",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.47776 1.17700 1.23400",
+        "$LIGHT_FORWARD -0.47776 1.17700 1.23400",
+        "$NAME_STR \"1899 Benz Dos-a-Dos 5 PS\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 35",
+        "$MOVEMENT_POWER_KW 3.68",
+        "$MOVEMENT_EMPTY_WEIGHT 0.65",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 35,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        9.37,
+        21.52,
+        35.0
+      ],
+      "source": {
+        "main": "857e96e289c015e46918d7b7",
+        "lod1": "2f16931728dc3ab60a71f437"
+      }
+    },
+    "daimler_phoenix_race": {
+      "name": "1900 Daimler Phoenix 23 PS Rennwagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58935 1.06400 1.55100",
+        "$LIGHT_FORWARD -0.58935 1.06400 1.55100",
+        "$NAME_STR \"1900 Daimler Phoenix 23 PS Rennwagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 16.92",
+        "$MOVEMENT_EMPTY_WEIGHT 1.4",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1900 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 80,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        15.16,
+        34.82,
+        56.65,
+        80.0
+      ],
+      "source": {
+        "main": "9c8a04dbf96fe2ea59186411",
+        "lod1": "da7606bb742a7dfcd9a0dbc7"
+      }
+    },
+    "benz_14ps_race": {
+      "name": "1900 Benz 14 PS Rennwagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.55758 1.06400 1.54400",
+        "$LIGHT_FORWARD -0.55758 1.06400 1.54400",
+        "$NAME_STR \"1900 Benz 14 PS Rennwagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 10.3",
+        "$MOVEMENT_EMPTY_WEIGHT 0.95",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1900 1901",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 65,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        17.39,
+        39.96,
+        65.0
+      ],
+      "source": {
+        "main": "e87ff917d8a2eee46175dd2d",
+        "lod1": "d8d1dee31a7cfb453ebff570"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "422827",
+      "service": 0,
+      "seams": []
+    },
+    "1": {
+      "rgb": "254232",
+      "service": 0,
+      "seams": []
+    },
+    "2": {
+      "rgb": "632328",
+      "service": 0,
+      "seams": []
+    },
+    "3": {
+      "rgb": "232c3d",
+      "service": 0,
+      "seams": []
+    },
+    "4": {
+      "rgb": "d2b789",
+      "service": 0,
+      "seams": []
+    }
+  }
+}
