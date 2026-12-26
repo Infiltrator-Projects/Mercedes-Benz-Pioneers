@@ -14,8 +14,8 @@ By the turn of the century Maybach’s **Mercedes 35 PS** had a long wheelbase, 
 
 ## Installation
 
-1. [Download 900000021.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-Pioneers/raw/refs/heads/main/production/900000021.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000021.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-Pioneers/raw/refs/heads/main/production/900000021.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000021/workshopconfig.ini`.
 
 ## Vehicles

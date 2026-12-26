@@ -1,0 +1,112 @@
+{
+  "kind": "open",
+  "map": {
+    "benz_patent_1": "pion3",
+    "benz_patent_2": "pion3",
+    "benz_patent_3": "pion3",
+    "mercedes_35ps_rennwagen": "pion2",
+    "mercedes_35ps": "pion2",
+    "mercedes_35ps_six_seat": "pion2",
+    "mercedes_8_11ps": "pion2",
+    "mercedes_12_16ps": "pion2",
+    "daimler_motorkutsche": "pioneer",
+    "benz_victoria": "pioneer",
+    "benz_velo": "pioneer",
+    "daimler_stahlrad": "pioneer",
+    "daimler_schroedter": "pioneer",
+    "benz_visavis": "pioneer",
+    "daimler_riemenwagen": "pioneer",
+    "daimler_phoenix": "pioneer",
+    "benz_ideal": "pioneer",
+    "benz_dosados": "pioneer",
+    "daimler_phoenix_race": "pioneer",
+    "benz_14ps_race": "pioneer"
+  },
+  "profiles": {
+    "pion2": {
+      "side": [
+        89,
+        67,
+        54,
+        77,
+        67,
+        51,
+        78,
+        48,
+        92,
+        57,
+        93,
+        39,
+        104,
+        40,
+        115,
+        57,
+        157,
+        53,
+        174,
+        65
+      ],
+      "references": [
+        "https://www.supercars.net/blog/1902-mercedes-40hp-simplex/"
+      ]
+    },
+    "pion3": {
+      "side": [
+        90,
+        69,
+        61,
+        69,
+        82,
+        49,
+        101,
+        58,
+        110,
+        49,
+        119,
+        48,
+        120,
+        24,
+        134,
+        26,
+        137,
+        38,
+        163,
+        36,
+        178,
+        62
+      ],
+      "references": [
+        "https://www.mercedes-benz.com.hk/en/passengercars/brand.html"
+      ]
+    },
+    "pioneer": {
+      "side": [
+        104,
+        80,
+        51,
+        74,
+        66,
+        57,
+        80,
+        66,
+        94,
+        67,
+        102,
+        49,
+        118,
+        43,
+        126,
+        26,
+        140,
+        39,
+        169,
+        40,
+        183,
+        63
+      ],
+      "references": [
+        "https://commons.wikimedia.org/wiki/File%3ABenz_Patent-Motorwagen_Velo_1894-2.JPG"
+      ]
+    }
+  }
+}
